@@ -1,6 +1,6 @@
 from typing import List, Optional, Union, Dict
 from agents import Agent
-from openai_agents import ResponseFormat  # Updated import path
+from openai_agents import ResponseFormat  # Corrected import path
 from security_wrapper import secure_request_wrapper
 
 
